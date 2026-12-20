@@ -1,4 +1,4 @@
-# AI Engineering — Introduction
+# AI Engineering - Introduction
 
 ## 1. What is AI Engineering?
 
